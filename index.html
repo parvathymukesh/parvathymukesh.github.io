@@ -61,9 +61,9 @@
           <div class="project-top"><span class="project-number">01</span><span class="project-type">CLOUD AUTOMATION · GENAI</span></div>
           <div class="project-art art-purple"><div class="flow-node">Alert</div><i>→</i><div class="flow-node">AWS<br>Workflow</div><i>→</i><div class="flow-node">Knowledge<br>draft</div></div>
           <h3>Automated Knowledge Base Creator</h3>
-          <p>Designed an event-driven workflow that turns operational alerts and log context into structured knowledge-base drafts for human review.</p>
-          <div class="stack"><span>AWS Lambda</span><span>S3</span><span>Step Functions</span><span>Bedrock</span><span>OpenSearch</span></div>
-          <ul><li>Orchestrates alert ingestion, log analysis and knowledge retrieval.</li><li>Uses retrieval-augmented generation to add relevant documentation context.</li><li>Prepares review-ready content and supports a human approval step.</li></ul>
+          Designed an end-to-end, event-driven alert-to-knowledge workflow that connects OpenSearch alerts to Microsoft Teams and creates a detailed Confluence knowledge-base page for each alert. The page captures what happened, relevant log and impact context, and suggested remedies to help teams investigate and resolve similar incidents.</p>
+          <div class="stack"><span>Amazon SES</span><span>Amazon SNS</span><span>AWS Step Functions</span><span>AWS Lambda</span><span>API Gateway</span><span>Amazon S3</span><span>Amazon Bedrock</span><span>OpenSearch</span><span>Microsoft Teams</span><span>Confluence</span></div>
+          <ul><li>Uses AWS services including SES, SNS, Step Functions, Lambda and API Gateway to orchestrate the alert workflow from OpenSearch through to Teams notifications.</li><li>Processes alert details and relevant logs, then builds a structured knowledge base covering the alert, its impact and suggested resolution steps.</li><li>Publishes the documented alert analysis and recommended remedies to a Confluence page, creating reusable operational knowledge for support and development teams.</li></ul>
         </article>
         <article class="project-card">
           <div class="project-top"><span class="project-number">02</span><span class="project-type">AI · WORKFLOW AUTOMATION</span></div>
@@ -76,21 +76,28 @@
         <article class="project-card">
           <div class="project-top"><span class="project-number">03</span><span class="project-type">OBSERVABILITY</span></div>
           <div class="project-art art-blue"><div class="terminal"><span>● ● ●</span><p>5xx error detected</p><p>↓ log context</p><p>↓ impact analysis</p><b>Actionable insight</b></div></div>
-          <h3>Intelligent Log & Alert Analysis</h3>
-          <p>Worked with application alerts and Nginx/OpenSearch logs to support faster investigation of API failures and recurring production issues.</p>
-          <div class="stack"><span>OpenSearch</span><span>CloudWatch</span><span>SNS</span><span>Python</span></div>
-          <ul><li>Connects alert context with relevant operational logs.</li><li>Supports trend analysis and structured troubleshooting.</li></ul>
+          <h3>Agent-Based API Failure Analysis</h3>
+          <p>Designed an agent-driven analysis workflow to reduce the manual effort involved in investigating engineering alert emails for failing APIs, particularly HTTP 4xx and 5xx responses. Engineers can submit an API request using a cURL command through Postman and receive an analysis report.</p>
+          <div class="stack"><span>OpenSearch Agents</span><span>Kong</span><span>Supervisor Agent</span><span>ReAct</span><span>Postman</span><span>cURL</span></div>
+          <ul><li>Uses predefined OpenSearch agents and Kong-related agent capabilities to support API failure investigation.</li><li>A supervisor agent coordinates the analysis based on the submitted API details and retrieves relevant alert and log context from OpenSearch.</li><li>Returns the findings as a structured report, helping reduce the need for analysts to manually investigate each engineering alert.</li></ul>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">04</span><span class="project-type">MACHINE LEARNING · KNOWLEDGE QUALITY</span></div>
+          <div class="project-art art-green"><div class="doc-stack"><span>Confluence page</span><span>Weighted criteria</span><span>Quality score ✓</span></div></div>
+          <h3>ML-Based Confluence Knowledge Base Quality Scorer</h3>
+          <p>Developed a scoring solution to assess the completeness and quality of knowledge-base pages created by the support team in Confluence. It evaluates each page against defined criteria, with weightages assigned to individual sections and subtopics based on whether the required information has been provided.</p>
+          <div class="stack"><span>Machine Learning</span><span>Python</span><span>Confluence</span><span>Weighted scoring</span></div>
+          <ul><li>Calculates a quality score for each knowledge-base page using weighted completeness criteria.</li><li>Generates a daily report showing page-level scores and how they compare with the defined standard score.</li><li>Helps support teams and stakeholders identify incomplete documentation and track whether knowledge articles meet the expected standard.</li></ul>
         </article>
         <article class="project-card">
-          <div class="project-top"><span class="project-number">04</span><span class="project-type">INTERNAL TOOLING</span></div>
-          <div class="project-art art-green"><div class="doc-stack"><span>KB / Runbook</span><span>Review status</span><span>Verified ✓</span></div></div>
-          <h3>Knowledge Management Automation</h3>
-          <p>Explored API-driven workflows to improve knowledge-page creation, review status, labels and consistency in Confluence.</p>
-          <div class="stack"><span>Confluence API</span><span>Node.js</span><span>Python</span><span>REST</span></div>
-          <ul><li>Automates repeatable documentation tasks.</li><li>Supports clearer review and verification workflows.</li></ul>
+          <div class="project-top"><span class="project-number">05</span><span class="project-type">INTERNAL DEVELOPER PLATFORM · API INTEGRATION</span></div>
+          <div class="project-art art-blue"><div class="doc-stack"><span>Development team</span><span>Internal ingress</span><span>Confluence APIs ✓</span></div></div>
+          <h3>Centralised Confluence API Integration via Internal Ingress</h3>
+          <p>Created a shared GitHub repository to make Confluence API capabilities easier for the wider development team to consume through the organisation’s internal ingress. It provides a common route for teams to work with Confluence APIs instead of each team integrating directly with the external APIs.</p>
+          <div class="stack"><span>GitHub</span><span>Confluence REST APIs</span><span>Internal Ingress</span><span>Developer Enablement</span></div>
+          <ul><li>Simplifies how development teams call Confluence APIs through the internal ingress.</li><li>Supports infrastructure and production support teams with documentation-related tasks and workflows.</li><li>Encourages a consistent, reusable integration approach across teams.</li></ul>
         </article>
         <article class="project-card">
-          <div class="project-top"><span class="project-number">05</span><span class="project-type">PLATFORM OPERATIONS</span></div>
+          <div class="project-top"><span class="project-number">06</span><span class="project-type">PLATFORM OPERATIONS</span></div>
           <div class="project-art art-orange"><div class="ops-grid"><span>Monitor</span><span>Investigate</span><span>Resolve</span><span>Improve</span></div></div>
           <h3>Production Support & Reliability</h3>
           <p>Led technical support activities for an educational platform, connecting incident response, root-cause analysis, documentation and engineering teams.</p>
